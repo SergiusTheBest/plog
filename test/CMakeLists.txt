@@ -30,11 +30,11 @@ set(SOURCES
 )
 
 #
-# Check wchar_t platform support
+# Check wchar_t platform support using the C++ compiler
 #
 
 include(CheckTypeSize)
-CHECK_TYPE_SIZE(wchar_t PLOG_SIZEOF_WCHAR)
+CHECK_TYPE_SIZE(wchar_t PLOG_SIZEOF_WCHAR LANGUAGE CXX)
 
 #
 # Test creation functions to avoid code duplication
