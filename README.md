@@ -1246,4 +1246,3 @@ This version of plog is licensed under the [MIT license](https://choosealicense.
 
 See [CHANGELOG.md](CHANGELOG.md).
 
-Maintainers can find release instructions in [RELEASING.md](https://github.com/SergiusTheBest/plog/blob/master/.github/RELEASING.md).
