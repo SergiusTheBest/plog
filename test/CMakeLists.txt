@@ -27,6 +27,7 @@ set(SOURCES
     StdContainers.cpp
     StdManipulators.cpp
     StdStreamable.cpp
+    Version.cpp
 )
 
 #
@@ -45,6 +46,7 @@ function(plog_add_test _target)
 
     target_link_libraries(${_target} plog::plog)
     target_compile_definitions(${_target} PRIVATE DOCTEST_CONFIG_NO_POSIX_SIGNALS DOCTEST_CONFIG_NO_MULTITHREADING)
+    target_compile_definitions(${_target} PRIVATE PLOG_TEST_VERSION="${plog_VERSION}")
     set_target_properties(${_target} PROPERTIES FOLDER Test)
 
     # Add std::filesystem support library for GCC

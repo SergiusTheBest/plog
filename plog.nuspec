@@ -17,6 +17,7 @@
   <files>
     <file src="include/**/*.h"  target="/lib/native" />
     <file src="README.md"       target="/docs" />
+    <file src="CHANGELOG.md"    target="/docs" />
     <file src="plog.targets"    target="/build/native" />
     <file src="LICENSE" />
   </files>

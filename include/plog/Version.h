@@ -1,0 +1,6 @@
+#pragma once
+
+#define PLOG_VERSION_MAJOR 1
+#define PLOG_VERSION_MINOR 1
+#define PLOG_VERSION_PATCH 11
+#define PLOG_VERSION_STRING "1.1.11"
