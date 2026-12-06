@@ -45,6 +45,7 @@
             "doc",
             "include",
             "samples/Arduino",
+            "CHANGELOG.md",
             "LICENSE",
             "README.md"
         ]
